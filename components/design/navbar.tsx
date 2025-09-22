@@ -5,17 +5,17 @@ import { useEffect, useState } from "react"
 import Image from "next/image"
 
 export function Navbar() {
-  const [isScrolled, setIsScrolled] = useState(false)
+  // const [isScrolled, setIsScrolled] = useState(false)
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const heroHeight = window.innerHeight * 0.8
-      setIsScrolled(window.scrollY > heroHeight)
-    }
+  // useEffect(() => {
+  //   const handleScroll = () => {
+  //     const heroHeight = window.innerHeight * 0.8
+  //     setIsScrolled(window.scrollY > heroHeight)
+  //   }
 
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+  //   window.addEventListener("scroll", handleScroll)
+  //   return () => window.removeEventListener("scroll", handleScroll)
+  // }, [])
 
   return (
     <nav
