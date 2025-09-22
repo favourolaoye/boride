@@ -8,7 +8,7 @@ import { Footer } from "@/components/design/footer"
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <main className="min-h-screen font-inter">
       <Navbar />
       <HeroSection />
       <FeaturesSection />

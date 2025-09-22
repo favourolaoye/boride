@@ -82,7 +82,7 @@ export default function TestimonialsSection() {
                 </div>
               </CardContent>
             </Card>
-          ))}
+          ))} 
         </div>
       </div>
     </section>
